@@ -1,5 +1,11 @@
 # SIREN Setup Instructions
 
+Necessary machines:
+Raspberry pi with Raspbian or Ubuntu 16.04 Desktop VM
+2x Ubuntu 14.04 Server VM (or other ubuntu)
+Windows 7 VM
+attack VM of your choice for testing (any Ubuntu Desktop, Kali, blackarch, slingshot) **must be Linux**
+
 ## Download Linux dependencies
 1. Recommend Ubuntu-based, raspbian is good
 2. sudo apt-get install build-essential python-dev libmysqlclient-dev python-virtualenv python-pip
