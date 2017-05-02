@@ -83,4 +83,14 @@ If some don’t resolve, install what Linux tells you to
 56. sudo nano /etc/apache2/apache2.conf
 57. uncomment <directory /srv/> block
 58. change /srv/ to path to /siren/Website/myapp/public
-59. sudo nano /etc/apache2/sites-available/000-default.conf
+59. sudo nano /etc/apache2/sites-available/000-default.conf  
+
+## Client setup
+60. In your Linux client's home directory, clone the SIREN repository.
+61. install python 2.7.12 and git
+62. cd into siren_client
+63. run the client with sudo python siren_client.py
+64. Install python 2.7 and git on your Windows Machine
+65. Open git bash
+66. clone the SIREN repository.
+67. Open IDLE, open siren_client.py and run
